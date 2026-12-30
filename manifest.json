@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Homepage - Cyberpunk Glass",
+  "version": "1.0.0",
+  "description": "iOS Glassmorphic Cyberpunk New Tab experience with customizable navigation, apps, and widgets.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "bookmarks"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "icons": {
+    "16": "assets/icons/icon-16.png",
+    "48": "assets/icons/icon-48.png",
+    "128": "assets/icons/icon-128.png"
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage</title>
+  <link rel="icon" type="image/png" href="assets/icons/icon-48.png">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- Dynamic Wallpaper Layer -->
+  <div id="wallpaper-background"></div>
+
+  <!-- Main Application Container -->
+  <div id="app-root">
+    <!-- Top Header Bar -->
+    <header id="header-root"></header>
+
+    <!-- Center Search Bar -->
+    <div id="search-root"></div>
+
+    <!-- Main Screens Grid (Widgets & Apps) -->
+    <main id="grid-root"></main>
+  </div>
+
+  <!-- Interactive Modal Overlays -->
+  <div id="menu-drawer-overlay" class="modal-overlay"></div>
+  <div id="folder-modal-overlay" class="modal-overlay"></div>
+  <div id="website-modal-overlay" class="modal-overlay"></div>
+  <div id="app-modal-overlay" class="modal-overlay"></div>
+
+  <!-- Custom Right-Click Context Menu -->
+  <div id="custom-context-menu"></div>
+
+  <!-- Main JavaScript Entry Point -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

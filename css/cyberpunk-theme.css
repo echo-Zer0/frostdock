@@ -1,0 +1,105 @@
+/* Cyberpunk Aesthetic Variables and Utility Styles */
+:root {
+  --neon-cyan: #00f0ff;
+  --neon-pink: #ff007f;
+  --neon-purple: #a855f7;
+  --neon-amber: #f59e0b;
+  --neon-green: #10b981;
+  --neon-blue: #3b82f6;
+
+  /* Theme Accents */
+  --accent-primary: var(--neon-cyan);
+  --accent-secondary: var(--neon-pink);
+  --accent-glow: rgba(0, 240, 255, 0.35);
+  --accent-glow-subtle: rgba(0, 240, 255, 0.15);
+
+  /* Backgrounds & Glass */
+  --bg-primary: #080c16;
+  --bg-surface: rgba(13, 19, 33, 0.72);
+  --bg-surface-hover: rgba(22, 32, 54, 0.82);
+  --bg-surface-active: rgba(30, 44, 74, 0.9);
+  
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-accent: #00f0ff;
+
+  /* Glass Borders */
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --glass-border-hover: rgba(0, 240, 255, 0.4);
+  --glass-border-active: rgba(0, 240, 255, 0.8);
+
+  /* Elevation */
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+  --shadow-neon: 0 0 16px var(--accent-glow);
+  --shadow-neon-lg: 0 0 28px var(--accent-glow);
+}
+
+/* Theme variations */
+body[data-theme="tokyo-midnight"] {
+  --accent-primary: #ec4899;
+  --accent-secondary: #8b5cf6;
+  --accent-glow: rgba(236, 72, 153, 0.35);
+  --accent-glow-subtle: rgba(236, 72, 153, 0.15);
+  --glass-border-hover: rgba(236, 72, 153, 0.4);
+  --glass-border-active: rgba(236, 72, 153, 0.8);
+  --text-accent: #f472b6;
+}
+
+body[data-theme="matrix-grid"] {
+  --accent-primary: #10b981;
+  --accent-secondary: #06b6d4;
+  --accent-glow: rgba(16, 185, 129, 0.35);
+  --accent-glow-subtle: rgba(16, 185, 129, 0.15);
+  --glass-border-hover: rgba(16, 185, 129, 0.4);
+  --glass-border-active: rgba(16, 185, 129, 0.8);
+  --text-accent: #34d399;
+}
+
+body[data-theme="synthwave-sunset"] {
+  --accent-primary: #f97316;
+  --accent-secondary: #d946ef;
+  --accent-glow: rgba(249, 115, 22, 0.35);
+  --accent-glow-subtle: rgba(249, 115, 22, 0.15);
+  --glass-border-hover: rgba(249, 115, 22, 0.4);
+  --glass-border-active: rgba(249, 115, 22, 0.8);
+  --text-accent: #fb923c;
+}
+
+body[data-theme="obsidian-glass"] {
+  --accent-primary: #38bdf8;
+  --accent-secondary: #64748b;
+  --accent-glow: rgba(56, 189, 248, 0.25);
+  --accent-glow-subtle: rgba(56, 189, 248, 0.1);
+  --glass-border-hover: rgba(56, 189, 248, 0.35);
+  --glass-border-active: rgba(56, 189, 248, 0.7);
+  --text-accent: #38bdf8;
+}
+
+/* Neon Glow Utilities */
+.neon-text-glow {
+  text-shadow: 0 0 10px var(--accent-primary), 0 0 20px var(--accent-glow);
+}
+
+.neon-box-glow {
+  box-shadow: 0 0 20px var(--accent-glow), inset 0 0 10px var(--accent-glow-subtle);
+}
+
+.neon-border-glow {
+  border-color: var(--accent-primary) !important;
+  box-shadow: 0 0 12px var(--accent-glow);
+}
+
+/* Cyber subtle grid scanlines */
+.cyber-scanlines::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+  z-index: 2;
+  background-size: 100% 3px, 6px 100%;
+  pointer-events: none;
+  opacity: 0.3;
+}
