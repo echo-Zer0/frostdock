@@ -1,4 +1,4 @@
-# iHomepage - Cyberpunk Glass Edition
+# FrostDock - Cyberpunk Glass Edition
 
 > **A Next-Generation Brave Browser New Tab & Homepage Extension**  
 > Blending high-performance iOS glassmorphic aesthetics with a dark cyberpunk atmosphere, responsive multi-page screen snapping, local-first storage, editable categories, automatic favicon resolution, and interactive apps.
@@ -7,7 +7,7 @@
 
 ## ⚡ Overview
 
-**iHomepage Cyberpunk Glass** is a production-grade Chromium / Brave extension (Manifest V3) designed to transform your default new tab page into a sleek, futuristic workspace. Built with native ES modules and hardware-accelerated CSS3 backdrop filters, it delivers fluid 60fps animations with zero bloat and zero external tracking.
+**FrostDock** is a production-grade Chromium / Brave extension (Manifest V3) designed to transform your default new tab page into a sleek, futuristic workspace. Built with native ES modules and hardware-accelerated CSS3 backdrop filters, it delivers fluid 60fps animations with zero bloat and zero external tracking.
 
 ---
 
@@ -89,7 +89,7 @@ Right-click anywhere on the new tab canvas or directly on any shortcut:
 ## 📂 Project Architecture
 
 ```
-my-brave-extension/
+frostdock/
 ├── manifest.json              # Chrome/Brave Manifest V3 configuration
 ├── index.html                 # Main New Tab document
 ├── README.md                  # Documentation and manual
@@ -107,7 +107,7 @@ my-brave-extension/
     │   ├── migration.js       # Migration logic (purges legacy RSS & Terminal)
     │   └── storage.js         # chrome.storage.local wrapper & JSON export/import
     ├── components/
-    │   ├── header.js          # Top header bar, iHomepage button, live clock
+    │   ├── header.js          # Top header bar, FrostDock button, live clock
     │   ├── search.js          # Pill search bar & multi-engine selector
     │   ├── grid.js            # Scroll-based screen navigation & widget container
     │   ├── folder.js          # Folder squircle & popover modal with favicons
@@ -119,7 +119,7 @@ my-brave-extension/
     │   ├── websiteCenter.js   # Editable categories, custom tabs, website management
     │   └── clock.js           # Digital neon clock widget
     ├── modals/
-    │   ├── menuDrawer.js      # Main iHomepage options drawer (5 categories)
+    │   ├── menuDrawer.js      # Main FrostDock options drawer (5 categories)
     │   └── websiteModal.js    # Add/Edit Website modal with automatic favicon
     ├── apps/
     │   └── appModals.js       # Built-in Calculator, Clock, Bookmarks modals
@@ -138,9 +138,9 @@ You can load this extension directly into Brave without needing any build tools 
 2. Navigate to `brave://extensions` in the URL bar (or open menu **Settings > Extensions**).
 3. Enable **Developer mode** using the toggle switch in the top-right corner.
 4. Click the **Load unpacked** button in the top-left toolbar.
-5. Select the project directory:
+5. Select the cloned/extracted project directory (e.g., `frostdock`):
    ```
-   /home/zero/Templates/customization/my-brave-extension
+   /path/to/frostdock
    ```
 6. Open a **New Tab** (`Ctrl + T` or `Cmd + T`).
 7. Enjoy your Cyberpunk iOS Glassmorphic homepage!
